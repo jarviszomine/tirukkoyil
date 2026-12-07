@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tirukkoyil · The Shiva temples of Tamil Nadu</title>
+<meta name="description" content="Scroll to open the sanctum doors of a Tamil Shiva temple, then read what stands inside and where the great temples are.">
+<meta name="theme-color" content="#080605">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tirukkoyil · Scroll to open the sanctum doors">
+<meta property="og:description" content="Walk up to a Tamil Shiva temple, scroll, and the doors open on the lingam.">
+<meta property="og:image" content="https://jarviszomine.github.io/tirukkoyil/img/share.jpg">
+<meta property="og:url" content="https://jarviszomine.github.io/tirukkoyil/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Instrument+Sans:wght@400;500;600&family=Noto+Serif+Tamil:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/gopuram.jpg">
+<link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+<a class="skip" href="#film">Skip to the sanctum doors</a>
+
+<header class="nav" id="nav">
+  <a class="mark" href="#top" aria-label="Tirukkoyil, back to top">
+    <span class="mark-ta" lang="ta">திருக்கோயில்</span>
+    <span class="mark-en">Tirukkoyil</span>
+  </a>
+  <nav aria-label="Sections">
+    <a href="#film">The doors</a>
+    <a href="#sanctum">Inside the sanctum</a>
+    <a href="#temples">Seven temples</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- 1 · HERO -->
+  <section class="hero" aria-labelledby="h1">
+    <div class="hero-img" id="heroImg" role="img" aria-label="A Tamil temple gopuram before sunrise"></div>
+    <div class="hero-shade"></div>
+    <div class="wrap hero-copy">
+      <p class="eyebrow" lang="ta">தென்னாடுடைய சிவனே போற்றி</p>
+      <h1 id="h1">The Shiva temples<br>of Tamil Nadu</h1>
+      <p class="lede">Granite towers, lamp-lit sanctums and thirteen centuries of unbroken worship. Scroll, and the sanctum doors open.</p>
+      <a class="cue" href="#film"><span>Walk to the doors</span><i aria-hidden="true"></i></a>
+    </div>
+  </section>
+
+  <!-- 2 · THE FILM: scroll opens the doors -->
+  <section class="film" id="film" aria-label="The sanctum doors open as you scroll">
+    <div class="film-pin" id="pin">
+      <div class="sanctum" id="sanctumPlate">
+        <div class="sanctum-img" id="sanctumImg"></div>
+        <div class="sanctum-glow"></div>
+        <div class="smoke s1"></div><div class="smoke s2"></div>
+      </div>
+
+      <div class="stage" id="stage">
+        <div class="jamb" id="jamb"></div>
+        <div class="leaves" id="leaves">
+          <div class="leaf leaf-l" id="leafL"><div class="leaf-shade"></div></div>
+          <div class="leaf leaf-r" id="leafR"><div class="leaf-shade"></div></div>
+        </div>
+        <div class="frame" id="frame"></div>
+        <div class="seam" id="seam"></div>
+        <div class="spill" id="spill"></div>
+        <div class="warm" id="warm"></div>
+      </div>
+
+      <div class="rays" id="rays"><i></i><i></i><i></i><i></i><i></i></div>
+      <canvas class="dust" id="dust" aria-hidden="true"></canvas>
+      <div class="vignette" id="vignette"></div>
+      <div class="scrim" id="scrim"></div>
+      <div class="grain" id="grain" aria-hidden="true"></div>
+
+      <div class="beats wrap">
+        <div class="beat" data-in="0.00" data-out="0.13">
+          <p class="beat-k" lang="ta">திருக்கதவு</p>
+          <h2>Between pujas, the sanctum is shut.</h2>
+          <p>Aged teak and brass, set in granite blackened by centuries of lamp smoke.</p>
+        </div>
+        <div class="beat" data-in="0.16" data-out="0.30">
+          <p class="beat-k" lang="ta">திருப்பள்ளியெழுச்சி</p>
+          <h2>The bolt is drawn before sunrise.</h2>
+          <p>Lamp light finds the seam first.</p>
+        </div>
+        <div class="beat" data-in="0.34" data-out="0.52">
+          <p class="beat-k" lang="ta">கருவறை</p>
+          <h2>The doors swing inward.</h2>
+          <p>The garbhagriha has no window. Everything inside is lit by flame.</p>
+        </div>
+        <div class="beat beat-end" data-in="0.86" data-out="1.01">
+          <p class="mantra" lang="ta">ஓம் நம சிவாய</p>
+          <h2>Shiva, as a Tamil sanctum shows him.</h2>
+          <p>Not a figure. A lingam of black granite, dressed for the day.</p>
+        </div>
+      </div>
+
+      <div class="meter" aria-hidden="true"><i id="meter"></i></div>
+    </div>
+  </section>
+
+  <!-- 3 · WHAT YOU ARE LOOKING AT -->
+  <section class="anatomy" id="sanctum" aria-labelledby="h-an">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow" lang="ta">மூலவர்</p>
+        <h2 id="h-an">What stands inside the sanctum</h2>
+        <p class="sec-lede">Every object in a Shiva sanctum has a name and a job. These six are in almost every temple in the state.</p>
+      </header>
+      <ol class="parts">
+        <li><span class="n">01</span><h3>Lingam <em lang="ta">லிங்கம்</em></h3><p>The form in which Shiva is worshipped: a smooth pillar with no face or limbs. It is the moolavar, fixed in the floor and never moved.</p></li>
+        <li><span class="n">02</span><h3>Avudaiyar <em lang="ta">ஆவுடையார்</em></h3><p>The round pedestal that holds the lingam, read as Shakti. Its spout carries the water, milk and honey of each abhishekam out to the north.</p></li>
+        <li><span class="n">03</span><h3>Tiruneeru <em lang="ta">திருநீறு</em></h3><p>Sacred ash drawn in three level lines, the tripundra, often with a dot of kumkum at the centre. Worshippers wear the same mark.</p></li>
+        <li><span class="n">04</span><h3>Nagabharanam <em lang="ta">நாகாபரணம்</em></h3><p>A hooded cobra in silver or gold, set over the lingam after the bath as part of the alankaram, the dressing of the deity.</p></li>
+        <li><span class="n">05</span><h3>Vilvam <em lang="ta">வில்வம்</em></h3><p>Bael leaves, three to a stem. They are the leaf offered to Shiva, strung as garlands or laid on the lingam by hand.</p></li>
+        <li><span class="n">06</span><h3>Deepam <em lang="ta">தீபம்</em></h3><p>Oil lamps: standing kuthu vilakku, hanging thooku vilakku, and the camphor flame the priest circles at arati.</p></li>
+      </ol>
+      <p class="nandi">Turn around and you face Nandi, the bull. In every Shiva temple he sits outside the sanctum and looks straight at the lingam.</p>
+    </div>
+  </section>
+
+  <!-- 4 · SEVEN TEMPLES -->
+  <section class="temples" id="temples" aria-labelledby="h-te">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow" lang="ta">சிவாலயங்கள்</p>
+        <h2 id="h-te">Seven temples to start with</h2>
+        <p class="sec-lede">Tamil Nadu has thousands of Shiva temples. The hymns of the Tevaram alone name 276. These seven show the range.</p>
+      </header>
+      <ul class="rows">
+        <li><span class="place">Thanjavur</span><h3>Brihadeeswarar <em lang="ta">பெருவுடையார் கோயில்</em></h3><p>Raised by Rajaraja Chola I and consecrated in 1010. A granite vimana about 66 metres tall stands directly over the sanctum. UNESCO World Heritage.</p></li>
+        <li><span class="place">Chidambaram</span><h3>Thillai Nataraja <em lang="ta">தில்லை நடராஜர் கோயில்</em></h3><p>Shiva as Nataraja, the dancer, under a gold-tiled roof. The temple of space among the five element shrines, with an empty chamber kept behind a curtain.</p></li>
+        <li><span class="place">Tiruvannamalai</span><h3>Arunachaleswarar <em lang="ta">அண்ணாமலையார் கோயில்</em></h3><p>The temple of fire, at the foot of the Arunachala hill. On Karthigai Deepam a beacon is lit on the summit and seen for miles.</p></li>
+        <li><span class="place">Madurai</span><h3>Meenakshi Sundareswarar <em lang="ta">மீனாட்சி சுந்தரேஸ்வரர் கோயில்</em></h3><p>Fourteen gopurams, the southern one about 52 metres tall, around twin shrines for Meenakshi and Shiva as Sundareswarar.</p></li>
+        <li><span class="place">Rameswaram</span><h3>Ramanathaswamy <em lang="ta">இராமநாதசுவாமி கோயில்</em></h3><p>One of the twelve jyotirlingas, on an island in the Palk Strait. Its pillared corridors are among the longest of any temple, and pilgrims bathe at 22 wells inside.</p></li>
+        <li><span class="place">Kanchipuram</span><h3>Ekambareswarar <em lang="ta">ஏகாம்பரேஸ்வரர் கோயில்</em></h3><p>The temple of earth. The lingam is said to be of sand, so it is never bathed with water. A mango tree in the courtyard gives the temple its name.</p></li>
+        <li><span class="place">Thiruvanaikaval</span><h3>Jambukeswarar <em lang="ta">ஜம்புகேஸ்வரர் கோயில்</em></h3><p>The temple of water, on Srirangam island near Tiruchirappalli. A spring rises under the lingam and the sanctum floor stays wet.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 · CLOSE -->
+  <section class="close" aria-labelledby="h-cl">
+    <div class="wrap">
+      <p class="mantra big" lang="ta">திருச்சிற்றம்பலம்</p>
+      <h2 id="h-cl">Go before sunrise. The doors open once more at dusk.</h2>
+      <a class="btn" href="#film">Open the doors again</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><span lang="ta">திருக்கோயில்</span> · Tirukkoyil</p>
+    <p class="fine">The gopuram, doors and sanctum on this page are generated illustrations of a typical Tamil Shiva temple, not photographs of one named shrine.</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="cfg.js?v=4"></script>
+<script src="film.js?v=4"></script>
+</body>
+</html>
